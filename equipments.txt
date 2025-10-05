@@ -1,0 +1,16 @@
+123;Descrição 1;Tipo 1;10.0
+456;Descrição 2;Tipo 2;15.0
+789;Descrição 3;Tipo 3;20.0
+101;Descrição 4;Tipo 4;25.0
+202;Descrição 5;Tipo 5;30.0
+303;Descrição 6;Tipo 6;35.0
+404;Descrição 7;Tipo 7;40.0
+505;Descrição 8;Tipo 8;45.0
+606;Descrição 9;Tipo 9;50.0
+707;Descrição 10;Tipo 10;55.0
+808;Descrição 11;Tipo 11;60.0
+909;Descrição 12;Tipo 12;65.0
+111;Descrição 13;Tipo 13;70.0
+222;Descrição 14;Tipo 14;75.0
+333;Descrição 15;Tipo 15;80.0
+10;teste;teste;12.5
